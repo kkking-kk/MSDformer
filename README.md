@@ -2,7 +2,7 @@
 [TPAMI 2026] Official Implementation of "MSDformer: Multi-scale Discrete Transformer For Time Series Generation"
 
 ## Related Papers
-* SDformer: SDformer: Similarity-driven Discrete Transformer For Time Series Generation, [NeurIPS 2024],[Paper Link](https://neurips.cc/virtual/2024/poster/94642), [Code](https://github.com/cmzsbql/SDformer)
+* SDformer:Similarity-driven Discrete Transformer For Time Series Generation, [NeurIPS 2024],[Paper Link](https://neurips.cc/virtual/2024/poster/94642), [Code](https://github.com/cmzsbql/SDformer)
 
 
 ## 1.Install the environment using yaml file
