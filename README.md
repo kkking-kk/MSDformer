@@ -37,12 +37,9 @@ If our work has inspired your research, you can  consider citing us:
   year={2024}
 }
 
-@misc{feng2026msdformermultiscalediscretetransformer,
-      title={MSDformer: Multi-scale Discrete Transformer For Time Series Generation}, 
-      author={Shibo Feng and Zhicheng Chen and Xi Xiao and Zhong Zhang and Qing Li and Xingyu Gao and Peilin Zhao},
-      year={2026},
-      eprint={2505.14202},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2505.14202}, 
+@article{feng2025msdformer,
+  title={MSDformer: Multi-scale Discrete Transformer For Time Series Generation},
+  author={Feng, Shibo and Chen, Zhicheng and Xiao, Xi and Zhang, Zhong and Li, Qing and Gao, Xingyu and Zhao, Peilin},
+  journal={arXiv preprint arXiv:2505.14202},
+  year={2025}
 }
