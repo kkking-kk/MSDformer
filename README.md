@@ -43,3 +43,10 @@ If our work has inspired your research, you can  consider citing us:
   journal={arXiv preprint arXiv:2505.14202},
   year={2025}
 }
+
+@article{li2026sdflow,
+  title={SDFlow: Similarity-Driven Flow Matching for Time Series Generation},
+  author={Li, Wei and Feng, Shibo and Wu, Pengcheng and Gao, Xingyu and Wu, Min and Zhao, Peilin},
+  journal={arXiv preprint arXiv:2605.05736},
+  year={2026}
+}
